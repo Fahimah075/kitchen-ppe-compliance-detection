@@ -1,0 +1,17 @@
+path: merged_ppe_dataset
+train: images/train
+val: images/val
+
+nc: 11
+names:
+  0: Hairnet
+  1: No_Hairnet
+  2: Mask
+  3: No_Mask
+  4: Uniform
+  5: No_Uniform
+  6: Headset
+  7: Gloves
+  8: No_Gloves
+  9: Shoes
+  10: No_Shoes

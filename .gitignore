@@ -1,0 +1,29 @@
+# Large media files
+*.mp4
+*.avi
+*.mov
+
+# Dataset images (too large for GitHub)
+merged_ppe_dataset/images/
+kitchen_ppe_dataset/images/
+extracted_frames/
+raw_exports/
+Fahimah_PPE_Dataset/images/
+verification_check/
+verification_check_full/
+test_videos/
+outputs/
+
+# Trained model weights (large files)
+runs/
+*.pt
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# CVAT exports
+*.zip
