@@ -25,9 +25,9 @@ compliance violations detected.
 This was a 3-person team project. Each member annotated a separate 
 supervisor-provided video for their assigned PPE classes:
 
-- **Fahimah** — Hairnet, No_Hairnet, Mask, No_Mask
-- **Arathi** — Uniform, No_Uniform, Headset
-- **Fawaz** — Gloves, No_Gloves, Shoes, No_Shoes
+- Person 1 — Hairnet, No_Hairnet, Mask, No_Mask
+- Person 2 — Uniform, No_Uniform, Headset
+- Person 3 — Gloves, No_Gloves, Shoes, No_Shoes
 
 ## Pipeline
 
